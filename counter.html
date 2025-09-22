@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+
+
+
+    <style>
+        .container{
+    max-width: 1360px;
+    width: 100%;
+    margin: auto;
+    padding: 0 30px;
+}
+body{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: auto;
+    padding-top: 150px;
+}
+h1{
+    font-size: 75px;
+}
+h2{
+    color: blue;
+    font-size: 100px;
+}
+button{
+    font-size: 40px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+    </style>
+</head>
+
+
+<body>
+    
+<main>
+    <section>
+        <div class="container">
+            <div class="counter">
+                <h1>Counter</h1>
+                <h2 id="counterDisplay">0</h2>
+                <div class="controls">
+                    <button onclick="AddCounter(-1)">-</button>
+                    <button onclick="reset()">Reset</button>
+                    <button onclick="AddCounter(1)">+</button>
+
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+
+
+
+
+    <script>
+        function AddCounter(count){
+    let  number=document.getElementById("counterDisplay").innerText
+     total= +number + +count; 
+    document.getElementById("counterDisplay").innerHTML=total
+
+}
+function reset(){
+    document.getElementById("counterDisplay").innerHTML=0;
+}
+    </script>
+</body>
+</html>
