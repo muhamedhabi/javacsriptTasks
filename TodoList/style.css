@@ -1,0 +1,132 @@
+
+.container{
+    max-width: 1360px;
+    width: 100%;
+    margin: auto;
+    padding: 0 30px;
+}
+h1{
+    font-size: 60px;
+    font-style: italic;
+}
+.ToDoList{
+ border: 1px solid;
+ padding: 40px 20px;
+ text-align: center;
+ border-radius: 5px;
+ padding-top: 0;
+
+}
+.inputDiv{
+    display: flex;
+    justify-content: space-between;
+}
+.AddTaskBtn{
+    padding-top: 16px;
+    padding-bottom: 11px;
+    width: 80px; 
+   
+}
+button{
+    border-radius: 5px; 
+
+}
+.AddTaskInp{
+    padding: 10px;
+    font-size: 20px;
+    width: 90%;
+    border-radius: 5px;
+
+    
+}
+ul{
+    margin: 10px 0;
+    padding: 10px 0;
+}
+ul li {
+    position: relative;
+    list-style: none;
+    padding: 20px 10px;
+    border: 1px solid;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+
+
+    -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+
+}
+ul li:hover{
+    background-color: gray;
+    /* color: white; */
+}
+ul li.checked {
+    background-color: lightblue;
+    
+}
+ul li.checked p{
+    text-decoration:line-through;
+
+}
+
+
+
+button{
+    color: white;
+    background-color: black;
+    padding: 10px 20px;
+}
+p{
+    font-size: 25px;
+    display: inline-block;
+    width: 70%;
+    margin: 0px 20px;
+    text-align: left;
+}
+
+.AddTaskBtn:hover{
+    background-color: blue;
+    font-weight: bolder;
+
+}
+
+
+.edit-btn:hover , .save-btn:hover{
+    background-color: green;
+    font-weight: bolder;
+
+}
+.delete-btn:hover , .cancel-btn:hover{
+    background-color: red;
+    font-weight: bolder;
+}
+
+.editInput{
+    width: 74.2%;
+    padding: 20px 10px;
+    font-size: 25px;
+
+}
+.checkbox{
+    width: 1.3em;
+    height: 1.3em;
+    background-color: white;
+    border-radius: 50%;
+    vertical-align: middle;
+    border: 3px solid gray;
+    appearance: none;
+    -webkit-appearance: none;
+    outline: none;
+    cursor: pointer;
+    margin-top: -5px;
+}
+
+.checkbox:checked {
+    background-color: gray;
+}
+
+
+  
